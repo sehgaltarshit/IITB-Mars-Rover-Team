@@ -1,0 +1,1 @@
+This is the report of the mechanical design of the robotic arm made in late 2024. I was the Robotic Arm subsystem lead of the team and worked with 3 more members, 1 year junior to me, named Bhuvan, Anvit and Atharv. Please refer to our youtube channel for more videos: https://youtube.com/@marsroverteamiitbombay2940?si=bZW-L-H_XzFOd5en
